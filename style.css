@@ -1,0 +1,195 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle, rgb(93, 93, 204), rgb(94, 94, 219), rgb(113, 113, 241), rgb(61, 61, 129));
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 75px auto;
+  background: rgb(208, 208, 247);
+  border-radius: 20px;
+  padding: 60px 80px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.1);
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: rgb(15, 12, 12);
+  font-weight: 700;
+}
+
+.signup-btn {
+  border: 1px solid #333;
+  padding: 5px 15px;
+  border-radius: 20px;
+}
+
+/* Main Content */
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.text-content {
+  flex: 1;
+  padding-right: 20px;
+}
+
+.text-content h2 {
+  font-size: 2.8rem;
+  color:#000;
+}
+
+.text-content h2 span {
+  color: #000;
+  font-weight: bold;
+}
+
+.badge {
+  display: inline-block;
+  margin: 15px 0;
+  background: #9997fd;
+  padding: 8px 15px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.text-content p {
+  font-size: 15px;
+  margin-bottom: 20px;
+  color: rgb(37, 37, 37);
+  line-height: 1.6;
+}
+
+.join-btn {
+  background: #734ef8;
+  color: #faf5f5;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.join-btn:hover {
+  background: linear-gradient(to right, #2575fc, #6a11cb);
+  box-shadow: 0 12px 24px rgba(106, 17, 203, 0.3);
+  transform: translateY(-2px);
+}
+
+.site-link {
+  padding: 5px;
+  margin-top: 15px;
+  font-size: 15px;
+  color: rgb(70, 65, 65);
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  font-family: 'poppins', sans-serif;
+  font-style: italic;
+}
+
+.site-link:hover {
+  color: #2575fc;
+  text-decoration: underline;
+  transform: scale(1.03);
+}
+
+.image-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-content img {
+  max-width: 100%;
+  width: 300px;
+  transform: rotate(0deg); /* ✅ Image is now straight */
+  transition: transform 0.3s ease;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 1024px) {
+  .container {
+    padding: 40px 30px;
+  }
+
+  nav ul {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .text-content {
+    padding-right: 0;
+  }
+
+  .text-content h2 {
+    font-size: 2.2rem;
+  }
+
+  .image-content img {
+    width: 220px;
+    transform: rotate(0deg); /* ✅ Mobile view bhi straight */
+    margin-bottom: 30px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .text-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .join-btn {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+}
